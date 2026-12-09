@@ -453,3 +453,106 @@ img {
   }
 }
 
+/* ABOUT PAGE */
+
+.about-hero {
+    padding: 110px 9% 100px;
+    max-width: 1100px;
+}
+
+.about-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 30px 0;
+}
+
+.about-intro {
+    max-width: 570px;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.about-image {
+    width: 100%;
+    height: 540px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.philosophy-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12%;
+    padding: 110px 9%;
+    border-bottom: 1px solid var(--stone);
+}
+
+.philosophy-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: 25px;
+}
+
+.philosophy-copy {
+    padding-top: 35px;
+}
+
+.philosophy-copy p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.about-closing {
+    text-align: center;
+    padding: 130px 8%;
+}
+
+.about-closing h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 25px 0 35px;
+}
+
+@media (max-width: 700px) {
+    .about-hero {
+        padding: 75px 7%;
+    }
+
+    .about-hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .about-image {
+        height: 330px;
+    }
+
+    .philosophy-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 75px 7%;
+    }
+
+    .philosophy-copy {
+        padding-top: 0;
+    }
+
+    .about-closing {
+        padding: 90px 7%;
+    }
+}
+
