@@ -2,80 +2,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FORMA | Architectural Eyewear</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORMA — Architectural eyewear shaped by proportion, material, and intention.">
+  <title>FORMA — Designed by Structure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <a href="index.html" class="logo">FORMA</a>
+  <header class="site-header">
+    <a href="index.html" class="wordmark">FORMA<span>®</span></a>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-        </nav>
-    </header>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="about.html">Our Philosophy</a>
+    </nav>
 
-    <main>
-        <section class="hero">
-            <p class="eyebrow">ARCHITECTURE MEETS EVERYDAY DESIGN</p>
-            <h1>Designed by Structure.<br>Defined by Form.</h1>
-            <p class="hero-text">
-                Eyewear shaped by architectural principles,
-                thoughtful proportions, and timeless simplicity.
-            </p>
-            <a href="#collection" class="button">EXPLORE THE COLLECTION</a>
-        </section>
+    <span class="header-note">OBJECTS OF FORM / 001</span>
+  </header>
 
-        <section class="intro">
-            <p class="eyebrow">THE FORMA PHILOSOPHY</p>
-            <h2>Less, but with intention.</h2>
-            <p>
-                We believe that the most meaningful designs are
-                created through balance, simplicity, and purpose.
-                FORMA approaches eyewear as an extension of
-                architecture: functional objects shaped by form.
-            </p>
-        </section>
+  <main>
 
-        <section class="collection" id="collection">
-            <p class="eyebrow">01 / THE COLLECTION</p>
-            <h2>Objects of everyday design.</h2>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">AN EXPLORATION IN FORM & FUNCTION</p>
+        <h1>Designed by<br>structure.<br><em>Defined by form.</em></h1>
+        <p class="hero-description">
+          Eyewear considered through the lens of architecture.
+          A study in proportion, material, and the beauty of simplicity.
+        </p>
+        <a href="#collection" class="text-link">DISCOVER THE COLLECTION <span>↗</span></a>
+      </div>
 
-            <div class="products">
-                <article class="product">
-                    <div class="product-image frame-one">
-                        <span>01</span>
-                    </div>
-                    <h3>THE STRUCTURE</h3>
-                    <p>Architectural acetate frames</p>
-                </article>
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+          alt="Minimalist architectural interior with natural stone and light">
+        <div class="image-caption">
+          <span>FIG. 001</span>
+          <span>SPACE / LIGHT / MATERIAL</span>
+        </div>
+      </div>
 
-                <article class="product">
-                    <div class="product-image frame-two">
-                        <span>02</span>
-                    </div>
-                    <h3>THE FORM</h3>
-                    <p>Minimalist optical eyewear</p>
-                </article>
+      <div class="hero-index">F — 01 / 03</div>
+    </section>
 
-                <article class="product">
-                    <div class="product-image frame-three">
-                        <span>03</span>
-                    </div>
-                    <h3>THE OBJECT</h3>
-                    <p>Contemporary sunglasses</p>
-                </article>
+    <section class="manifesto">
+      <p class="eyebrow">THE DESIGN APPROACH</p>
+      <h2>Less, but with<br><em>intention.</em></h2>
+      <p>
+        We believe the most meaningful objects are shaped by what is
+        essential. FORMA explores the relationship between architecture
+        and eyewear, translating spatial thinking into wearable design.
+      </p>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A STUDY IN THREE FORMS</p>
+          <h2>The collection<span>.</span></h2>
+        </div>
+        <p>CONCEPTUAL OBJECTS / 001—003</p>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <div class="product-image product-one">
+            <img
+              src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=85"
+              alt="Sunglasses presented as a minimalist fashion object">
+            <span class="product-number">01</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>THE STRUCTURE</h3>
+              <p>Architectural sunglasses</p>
             </div>
-        </section>
-    </main>
+            <span>↗</span>
+          </div>
+        </article>
 
-    <footer>
-        <a href="index.html" class="logo">FORMA</a>
-        <p>DESIGNED WITH INTENTION. EST. 2026.</p>
-    </footer>
+        <article class="product-card product-offset">
+          <div class="product-image product-two">
+            <img
+              src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1000&q=85"
+              alt="Contemporary eyeglasses with a refined silhouette">
+            <span class="product-number">02</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>THE FORM</h3>
+              <p>Everyday optical frames</p>
+            </div>
+            <span>↗</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image product-three">
+            <img
+              src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=1000&q=85"
+              alt="Minimal sculptural eyewear">
+            <span class="product-number">03</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>THE OBJECT</h3>
+              <p>Expressive statement frames</p>
+            </div>
+            <span>↗</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="design-note">
+      <div class="design-note-image">
+        <img
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+          alt="Quiet architectural interior with natural materials">
+      </div>
+      <div class="design-note-copy">
+        <p class="eyebrow">BEHIND THE FORM / 001</p>
+        <h2>Objects that<br>belong to their<br><em>environment.</em></h2>
+        <p>
+          Inspired by the discipline of architectural design,
+          each FORMA concept begins with an exploration of line,
+          balance, and material.
+        </p>
+        <a href="about.html" class="text-link">EXPLORE OUR PHILOSOPHY <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="closing-statement">
+      <p class="eyebrow">FORMA / EST. 2026</p>
+      <h2>Form follows<br><em>intention.</em></h2>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a href="index.html" class="wordmark">FORMA<span>®</span></a>
+    <p>DESIGNED BY STRUCTURE. DEFINED BY FORM.</p>
+    <a href="about.html">ABOUT FORMA ↗</a>
+    <span>© 2026 FORMA STUDIO</span>
+  </footer>
 
 </body>
 </html>
