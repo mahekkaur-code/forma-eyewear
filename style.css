@@ -1,0 +1,221 @@
+
+/* ==============================
+   FORMA — Architectural Eyewear
+   Main Stylesheet
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f3f0e9;
+    color: #252522;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 8%;
+    border-bottom: 1px solid #d8d3c9;
+}
+
+.logo {
+    color: #252522;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 7px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #252522;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #9b8068;
+}
+
+/* Homepage Hero */
+
+.hero {
+    min-height: 570px;
+    padding: 130px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(120deg, #e4ded2, #c8bdad);
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #827565;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 72px);
+    line-height: 1.12;
+    font-weight: 400;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    max-width: 430px;
+    color: #5c574f;
+    margin-bottom: 35px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #252522;
+    color: #f3f0e9;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #827565;
+}
+
+/* Introduction */
+
+.intro {
+    padding: 110px 15%;
+    text-align: center;
+}
+
+.intro h2,
+.collection h2 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.intro > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: #6d675e;
+}
+
+/* Product Collection */
+
+.collection {
+    padding: 90px 8%;
+    background-color: #e8e3d9;
+}
+
+.collection h2 {
+    margin-bottom: 45px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-image {
+    min-height: 300px;
+    display: flex;
+    align-items: flex-start;
+    padding: 18px;
+    background-color: #c8bdad;
+    color: #f3f0e9;
+}
+
+.product-image span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.frame-two {
+    background-color: #b6aa9a;
+}
+
+.frame-three {
+    background-color: #a79a89;
+}
+
+.product h3 {
+    margin-top: 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.product p {
+    margin-top: 5px;
+    color: #777065;
+    font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #777065;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 700px) {
+    header {
+        padding: 22px 6%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 90px 8%;
+    }
+
+    .intro {
+        padding: 75px 8%;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
