@@ -3,7 +3,7 @@
 ## Project Information
 
 - **Project Name:** FORMA — Architectural Eyewear
-- **Project Manager:** [Your Name]
+- **Project Manager:** Mahek Kaur
 - **Project Sponsor:** CMPA3302 Instructor
 - **Version:** 1.0
 - **Project Type:** Website Design and Development
