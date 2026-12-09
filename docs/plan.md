@@ -212,6 +212,6 @@ The project will be considered complete when:
 - The docs folder contains scope.md, plan.md, and retrospective.md.
 - The final repository is reviewed and submitted through Canvas.
 
-**Project Manager:** [Your Name]  
+**Project Manager:** Mahek Kaur  
 **Project:** FORMA — Architectural Eyewear  
 **Plan Version:** 1.0
